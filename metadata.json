@@ -1,0 +1,8 @@
+{
+  "name": "Cooking To-Do List Generator",
+  "description": "A clever full-stack AI planner that turns your day schedule into a custom cooking schedule, shoppable grocery list, allergen substitutions, and budget feasibility tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
